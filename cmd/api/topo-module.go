@@ -15,15 +15,15 @@ const (
 )
 
 var (
-	TopoModuleRegisterName = "onos-topo-module"
+	TopoModuleRegisterName = "api-topo-module"
 )
 
 type TopoEvent struct {
-	EventType EventType
+	EventType   EventType
 	EventSource string
 
 	ServiceName string
-	Timestamp time.Time
+	Timestamp   time.Time
 }
 
 type TopoModule interface {
